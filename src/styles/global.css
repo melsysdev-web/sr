@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary: #11d411;
+  --color-emergency: #f97316;
+  --color-background-light: #f6f8f6;
+  --color-background-dark: #102210;
+  --font-family-display: "Public Sans", sans-serif;
+}
+
+body {
+  font-family: "Public Sans", sans-serif;
+}
+
+.material-symbols-outlined {
+  user-select: none;
+}
+
+.font-fill {
+  font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24;
+}
