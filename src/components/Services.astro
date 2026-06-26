@@ -1,0 +1,61 @@
+---
+const services = [
+  {
+    icon: 'content_cut',
+    title: 'Poda de Árboles',
+    description: 'Mantenimiento preventivo, poda de aclareo y mejora de la estructura estética del árbol.',
+    iconWrapClass: 'size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6',
+    titleClass: 'text-xl font-bold mb-3',
+  },
+  {
+    icon: 'warning',
+    title: 'Retiro Peligroso',
+    description: 'Eliminación segura de ejemplares inestables que amenazan estructuras o cables eléctricos.',
+    iconWrapClass: 'size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6',
+    titleClass: 'text-xl font-bold mb-3',
+  },
+  {
+    icon: 'precision_manufacturing',
+    title: 'Trituración de Tocones',
+    description: 'Remoción completa de raíces y bases mediante maquinaria de alta precisión para liberar su jardín.',
+    iconWrapClass: 'size-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6',
+    titleClass: 'text-xl font-bold mb-3',
+  },
+  {
+    icon: 'cyclone',
+    title: 'Limpieza Post-Tormenta',
+    description: 'Respuesta rápida tras desastres naturales para remover escombros y ramas peligrosas.',
+    iconWrapClass: 'size-14 bg-emergency/10 rounded-xl flex items-center justify-center text-emergency mb-6',
+    titleClass: 'text-xl font-bold mb-3 text-emergency',
+  },
+];
+---
+
+<section class="px-6 md:px-20 py-20 bg-primary/5" id="servicios">
+  <div class="max-w-7xl mx-auto">
+    <div class="flex flex-col gap-4 mb-12 text-center md:text-left">
+      <h2 class="text-primary font-bold tracking-widest uppercase text-sm">Servicios Especializados</h2>
+      <h3 class="text-3xl md:text-4xl font-black text-slate-900 dark:text-slate-100">
+        Soluciones Integrales para tus Árboles
+      </h3>
+      <p class="text-slate-600 dark:text-slate-400 max-w-2xl">
+        Ofrecemos servicios profesionales con equipos de última generación para garantizar la
+        seguridad de su hogar y la salud de su paisaje.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {
+        services.map((service) => (
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-primary/10">
+            <div class={service.iconWrapClass}>
+              <span class="material-symbols-outlined text-3xl">{service.icon}</span>
+            </div>
+            <h4 class={service.titleClass}>{service.title}</h4>
+            <p class="text-sm text-slate-500 dark:text-slate-400">{service.description}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>
