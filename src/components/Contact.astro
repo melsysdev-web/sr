@@ -1,0 +1,116 @@
+---
+---
+
+<section class="px-6 md:px-20 py-24 bg-background-light dark:bg-background-dark" id="contacto">
+  <div class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-16">
+    <!-- Contact info -->
+    <div class="lg:w-1/2">
+      <h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-4">Contacto</h2>
+      <h3 class="text-3xl md:text-5xl font-black mb-6">¿Necesitas ayuda profesional?</h3>
+      <p class="text-lg text-slate-600 dark:text-slate-400 mb-10">
+        Completa el formulario para un presupuesto sin compromiso o llámanos directamente si es una
+        emergencia. Estamos operativos las 24 horas del día.
+      </p>
+
+      <div class="space-y-6">
+        <div class="flex items-start gap-4">
+          <div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+            <span class="material-symbols-outlined">call</span>
+          </div>
+          <div>
+            <p class="font-bold">Teléfono de Emergencias</p>
+            <a href="tel:+15551234567" class="text-xl font-black text-emergency hover:underline">
+              +1 (555) 123-4567
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+            <span class="material-symbols-outlined">mail</span>
+          </div>
+          <div>
+            <p class="font-bold">Correo Electrónico</p>
+            <a
+              href="mailto:info@santarosa.com"
+              class="text-slate-600 dark:text-slate-400 hover:text-primary transition-colors"
+            >
+              info@santarosa.com
+            </a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary shrink-0">
+            <span class="material-symbols-outlined">location_on</span>
+          </div>
+          <div>
+            <p class="font-bold">Ubicación</p>
+            <p class="text-slate-600 dark:text-slate-400">
+              Servicio en toda la zona metropolitana y alrededores
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact form -->
+    <div class="lg:w-1/2">
+      <div class="bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-xl border border-primary/10">
+        <form action="#" class="space-y-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="flex flex-col gap-2">
+              <label class="text-sm font-bold opacity-70" for="nombre">Nombre</label>
+              <input
+                id="nombre"
+                type="text"
+                placeholder="Juan Pérez"
+                class="rounded-lg border-primary/20 bg-background-light dark:bg-slate-900 dark:text-slate-100 focus:ring-primary focus:border-primary"
+              />
+            </div>
+            <div class="flex flex-col gap-2">
+              <label class="text-sm font-bold opacity-70" for="telefono">Teléfono</label>
+              <input
+                id="telefono"
+                type="tel"
+                placeholder="1234-5678"
+                class="rounded-lg border-primary/20 bg-background-light dark:bg-slate-900 dark:text-slate-100 focus:ring-primary focus:border-primary"
+              />
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label class="text-sm font-bold opacity-70" for="servicio">Tipo de Servicio</label>
+            <select
+              id="servicio"
+              class="rounded-lg border-primary/20 bg-background-light dark:bg-slate-900 dark:text-slate-100 focus:ring-primary focus:border-primary"
+            >
+              <option>Poda Preventiva</option>
+              <option>Retiro de Árbol</option>
+              <option>Emergencia Tormenta</option>
+              <option>Trituración de Tocón</option>
+              <option>Otro</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <label class="text-sm font-bold opacity-70" for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              rows="4"
+              placeholder="Describe brevemente tu necesidad..."
+              class="rounded-lg border-primary/20 bg-background-light dark:bg-slate-900 dark:text-slate-100 focus:ring-primary focus:border-primary"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full bg-primary text-white font-black py-4 rounded-xl shadow-lg hover:brightness-110 transition-all mt-4"
+          >
+            Enviar Solicitud de Presupuesto
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
