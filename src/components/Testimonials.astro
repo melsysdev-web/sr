@@ -1,0 +1,70 @@
+---
+const testimonials = [
+  {
+    quote:
+      'Llamamos a las 2 AM durante una tormenta porque un pino cayó sobre nuestra entrada. Estuvieron aquí en 30 minutos. Servicio impecable y muy profesional.',
+    name: 'Ricardo Méndez',
+    role: 'Propietario',
+    avatar:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuBQFagnBFgvR7BgSFHKe2oLQvwHVtoUYPSm1ddFctLg8hTdYm4fcuZJpHe4jPm_XJLYe2BCTSHhXg4YyHaDGQjo2bAd6hY0ausVyIjX7vU1JtUdjR3djJYzTZSOmBIUoRXIEVOvPwRP_W5wJeS-GKqQNMIvdsiSYnmJxqEfPbA9tT068YyfL9Vh09DHzAlTnAIB93IRDi19x8s3PHAnWO8OXY20_T37jkdB3JtXuoLqTuWQ84hydWiABNEoE-4hQFzbYvPEIFY3OQ',
+    featured: false,
+  },
+  {
+    quote:
+      'Excelente poda de mantenimiento. Se nota que aman los árboles y no solo cortan por cortar. Dejaron todo el jardín más limpio de lo que estaba.',
+    name: 'Ana Sofía López',
+    role: 'Residente local',
+    avatar:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuC7zPVF7M566tTosQL69xUbAClKQ0Qf3kyvo53DFrr4WptxH8Pjs1cJZ335nvStdNW31svhT626R3FQLRibzBrrOgWye4sug_-Xe79FytHpwkTlxCbZ4FP8VimaIMpoHVVn5_B-cwl-xKS_3dpNfNEdbKa8QIPYWBYnjwuPvsE3Ede-iBHRuAl_us3b5mky9EM9qjxB7Iaukz_Tz843eTGTQdSqRoewOBcwghV11vL-zZ6E908VPZusAfDXijlRJLbSOaKmh4fTXg',
+    featured: true,
+  },
+  {
+    quote:
+      'Profesionales, puntuales y con un precio justo. El equipo de trituración de tocones hizo magia en un espacio que dábamos por perdido.',
+    name: 'Carlos Guerra',
+    role: 'Administrador de fincas',
+    avatar:
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuBkbNsJUZ-B855gM59tClK7pX0bdl_vi7rG4WfUvLdNlTGW0h_cocf4kjd33E8RWdBHcj0BvFsZZtqTqQT_XEVY244Utvrib3wIamvyKH6THaVPv2l3yscZ03VAKbivyxj-vgS4VdoyGmm7YwpleudnqaciTISFMKAUnyaIpWRW1kcVMxLTkjR8xGvj2IUZmbxjlhCwQUALaEAo24apS6erng8O2fs5BryFg-AvXjpCiDbjOYYMCo2XJJ5AZIuTlejiVrJbEe83aQ',
+    featured: false,
+  },
+];
+---
+
+<section class="px-6 md:px-20 py-20 bg-slate-900 text-white" id="testimonios">
+  <div class="max-w-7xl mx-auto text-center mb-16">
+    <h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-4">Clientes Satisfechos</h2>
+    <h3 class="text-3xl md:text-5xl font-black">Lo que dicen de nuestro trabajo</h3>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+    {
+      testimonials.map((t) => (
+        <div
+          class={`bg-slate-800 p-8 rounded-2xl relative ${t.featured ? 'border-2 border-primary/30' : ''}`}
+        >
+          <span class="material-symbols-outlined text-5xl text-primary/20 absolute top-4 right-4">
+            format_quote
+          </span>
+          <div class="flex text-yellow-500 mb-4">
+            {[1, 2, 3, 4, 5].map((i) => (
+              <span class="material-symbols-outlined font-fill">star</span>
+            ))}
+          </div>
+          <p class="text-slate-300 mb-6 italic">"{t.quote}"</p>
+          <div class="flex items-center gap-4">
+            <div
+              class="size-12 rounded-full bg-slate-700 bg-cover bg-center shrink-0"
+              style={`background-image: url('${t.avatar}')`}
+              role="img"
+              aria-label={`Foto de ${t.name}`}
+            />
+            <div>
+              <p class="font-bold">{t.name}</p>
+              <p class="text-xs text-slate-500">{t.role}</p>
+            </div>
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>
